@@ -1,1 +1,1 @@
-hello users
+print nice
